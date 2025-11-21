@@ -1,0 +1,65 @@
+/* Обёртка компонента — чтобы всё было аккуратно выровнено */
+.draft-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+
+/* Стиль кнопки, содержащей список контактов */
+.contact-button {
+  background-color: #f0f4ff;
+  border: 1px solid #a0b0ff;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s;
+}
+
+.contact-button:hover {
+  background-color: #e0e8ff;
+}
+
+/* Стиль отдельного контакта внутри кнопки */
+.contact {
+  border: 1.5px solid #f11f96;
+  border-radius: 8px;
+  padding: 4px 0;
+  font-size: 16px;
+  color: #333;
+  white-space: nowrap;
+  width: 100px;
+  text-align: center;
+}
+
+.contact:focus {
+  /* border-color: #9c0359; */
+  box-shadow: 0 0 0 2px #9c0359;
+}
+
+
+/* Поле ввода, появляющееся после клика */
+.contact_textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  resize: vertical; /* разрешает тянуть только по вертикали */
+  min-height: 80px;
+  width: 20%;
+  font-family: inherit; /* чтобы шрифт совпадал с остальным интерфейсом */
+  background-color: #fff;
+}
+/* 
+.contact_textarea:focus {
+  border-color: #6a8cff;
+  box-shadow: 0 0 0 2px rgba(106, 140, 255, 0.2);
+} */
+
+.contact_textarea::placeholder {
+  color: #aaa;
+  opacity: 1;
+}

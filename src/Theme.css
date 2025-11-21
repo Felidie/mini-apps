@@ -1,0 +1,39 @@
+
+.theme-light {
+    background-color: white;
+    min-height: 100vh;
+    color: black;
+}
+
+.theme-dark {
+    background-color: black;
+    min-height: 100vh;
+    color: white;
+}
+
+.theme-light-btn {
+    border: none;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    background: black;
+    box-shadow: 0 5px 0 black;
+}
+
+.theme-dark-btn {
+    background-color: black;
+    border: none;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    background: white;
+    box-shadow: 0 5px 0 white;
+}

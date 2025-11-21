@@ -1,0 +1,117 @@
+.todo_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.todo_input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.todo_input:focus {
+  border-color: #007bff;
+}
+
+/* Кнопки выбора категории под инпутом */
+.todo_category_buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn_category {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn_category:hover {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.btn-delete {
+  width: 50%;
+  height: 40px;
+  display: block;
+  margin: 0 auto;
+  font-size: 14px;
+  border: 1px solid #ffd0d0;
+  border-radius: 4px;
+  background-color: #ffe7e7;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+
+.btn_delete:hover {
+  background-color: #f81212;
+  border-color: #f62222;
+}
+
+/* Категории — теперь в строку */
+.todo_categories {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.todo_category {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+}
+
+.todo_category h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Убираем точки и отступы у списка */
+.todo_category ul {
+  
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo_category li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 6px;
+  list-style: none;
+}
+
+.todo_category li input[type="checkbox"] {
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.todo_category label {
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  user-select: none;
+}
+
+.todo_category li::marker {
+ content: "";
+}
