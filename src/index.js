@@ -2,22 +2,22 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 // import Theme from './Theme';
-// import Counter from './Counter';
+import Counter from './Counter';
 // import Form from './Form';
 // import Search from './Search'
 // import Draft from './Draft'
-import Todo from './Todo'
+// import Todo from './Todo'
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     {/* <Theme/> */}
-    {/* <Counter/> */}
+    <Counter/>
     {/* <Form/> */}
     {/* <Search/> */}
     {/* <Draft/> */}
-    <Todo/>
+    {/* <Todo/> */}
   </React.StrictMode>
 );
 
